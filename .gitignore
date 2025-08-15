@@ -1,0 +1,16 @@
+# Системні файли
+.bash_history
+.bash_logout
+.bashrc
+.profile
+.sudo_as_admin_successful
+.lesshst
+.gitconfig
+
+# Логи та тимчасові файли
+*.log
+*.tar.gz
+/tmp
+
+# Приватні ключі та важлива інформація
+.ssh/
